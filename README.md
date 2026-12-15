@@ -25,6 +25,10 @@ No room on the card? The game's folder can go on a USB drive instead, as `usb1:/
 
 Hold the Wii Remote sideways, D-pad on the left. Tilt it forward or back to roll, twist it to turn, and use the D-pad to roll sideways. Shake once for a Quick Turn, again and again for Charge'n'Roll. 1 looks, 2 jumps, A confirms, B goes back, + pauses. A Classic Controller works as the DualShock, with A for ✕ (confirm) and B for ○ (back), and so does a Wii U Pro Controller: click both sticks for a Quick Turn. HOME opens the menu: grip, tilt, rumble, widescreen, volume.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
